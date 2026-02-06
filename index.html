@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cody Dalton — Web Designer & Developer</title>
+  <meta name="description" content="Portfolio of Your Name — web designer & developer. Projects, skills, and contact." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">✧</span>
+        <span class="brand-name">Cody Dalton</span>
+      </div>
+
+      <nav class="nav">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <h1>Web Designer &amp; Developer</h1>
+
+      <p class="lede">
+        I build reliable, thoughtfully crafted websites for small businesses, non-profits, and indie creators—balancing
+        solid functionality with creative design.
+      </p>
+
+      <div class="hero-actions">
+        <a class="button" href="#projects">View Projects</a>
+        <a class="button button-secondary" href="assets/codydalton-resume.pdf" target="_blank" rel="noopener">
+          Download Resume
+        </a>
+      </div>
+
+      <ul class="quick-facts" aria-label="Highlights">
+        <li>Front-end Design &amp; Development</li>
+        <li>Responsive, accessible UI</li>
+        <li>React • HTML/CSS • Vanilla JS</li>
+      </ul>
+    </div>
+
+    <div class="hero-card" aria-label="Profile card">
+      <img class="avatar" src="assets/avatar.png" alt="Portrait of Cody Dalton" />
+      <div class="hero-card-body">
+        <p class="hero-name">Cody Dalton</p>
+        <p class="hero-role">Web Designer / Developer</p>
+        <p class="hero-loc">Remote • Shohola, PA, United States</p>
+
+        <div class="hero-links">
+          <a href="https://github.com/codyddalton" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/cody-d-dalton" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:cody_d_dalton@proton.me">Email</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <section id="projects" class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Projects</h2>
+      <p>Selected work showing real-world impact, clean UI, and reliable implementation.</p>
+    </div>
+
+    <div class="projects-carousel" aria-label="Project carousel">
+        <div class="carousel-viewport">
+      <div class="carousel-track" id="projectsTrack" tabindex="0" aria-label="Scrollable projects">
+        <!-- ICAAD (Featured) -->
+        <article class="card project-card featured" aria-label="ICAAD Digital Exhibit">
+          <div class="project-top">
+            <h3>ICAAD Digital Exhibit</h3>
+            <span class="project-pill">Non-profit • Volunteer</span>
+          </div>
+
+          <!-- Image slot (centered) -->
+          <div class="project-media" aria-label="Project image">
+            <img
+              src="assets/icaad-preview.png"
+              alt="Screenshot preview of ICAAD Digital Exhibit"
+              loading="lazy"
+            />
+          </div>
+
+          <p>
+            A digitized version of a moving physical exhibit by Dilpreet Bhullar, originally hosted in New Delhi, made
+            accessible to a global audience through a responsive web experience.
+          </p>
+
+          <ul class="project-points">
+            <li><strong>Impact:</strong> Expanded access to an in-person exhibit for worldwide visitors.</li>
+            <li><strong>Role:</strong> Front-end developer &amp; web designer; deployed via AWS EC2.</li>
+          </ul>
+
+          <ul class="tags" aria-label="Tech stack">
+            <li>React</li>
+            <li>AWS EC2</li>
+          </ul>
+
+          <div class="card-links">
+            <a href="https://constantflux.icaad.ngo/" target="_blank" rel="noopener">Live</a>
+            <span class="muted">Code: Private</span>
+          </div>
+        </article>
+
+        <!-- TJO -->
+        <article class="card project-card" aria-label="True Jedi Order Website">
+          <div class="project-top">
+            <h3>True Jedi Order Website</h3>
+            <span class="project-pill">Community</span>
+          </div>
+           <div class="project-media" aria-label="Project image">
+            <img
+              src="assets/tjo-preview.png"
+              alt="Screenshot preview of TJO Website"
+              loading="lazy"
+            />
+          </div>
+          <p>
+            The main website for an online philosophy and self-development community. Acts as a public hub for newcomers,
+            explains training paths, and hosts an archive of articles and learning materials.
+          </p>
+
+          <ul class="project-points">
+            <li><strong>Focus:</strong> Clear information architecture and content-first layout.</li>
+            <li><strong>Role:</strong> Front-end developer &amp; designer; deployed to Neocities.</li>
+          </ul>
+
+          <ul class="tags" aria-label="Tech stack">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Vanilla JS</li>
+          </ul>
+
+          <div class="card-links">
+            <a href="https://truejediorder.neocities.org/" target="_blank" rel="noopener">Live</a>
+            <span class="muted">Code: Private</span>
+          </div>
+        </article>
+
+        <!-- ZenBoard -->
+        <article class="card project-card" aria-label="ZenBoard">
+          <div class="project-top">
+            <h3>ZenBoard</h3>
+            <span class="project-pill">In Progress</span>
+          </div>
+           <div class="project-media" aria-label="Project image">
+            <img
+              src="assets/zenboard-preview.png"
+              alt="Screenshot preview of ZenBoard"
+              loading="lazy"
+            />
+          </div>
+          <p>
+            A lightweight digital noteboard for tracking to-dos without the clutter of scattered notes—designed for simple,
+            visual organization.
+          </p>
+
+          <ul class="project-points">
+            <li><strong>Goal:</strong> Quick capture, easy rearranging, and a distraction-free layout.</li>
+            <li><strong>Role:</strong> Solo project.</li>
+          </ul>
+
+          <ul class="tags" aria-label="Tech stack">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+
+          <div class="card-links">
+            <span class="muted">Live: Not yet</span>
+            <span class="muted">Code: Not yet</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="carousel-controls" aria-label="Project navigation">
+        <button class="carousel-btn" type="button" id="projectsPrev" aria-label="Previous projects">
+          &lt;
+        </button>
+        <button class="carousel-btn" type="button" id="projectsNext" aria-label="Next projects">
+          &gt;
+        </button>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+    <section id="about" class="section section-alt">
+  <div class="container two-col">
+    <div>
+      <h2>About</h2>
+
+      <p>
+        I’m a web designer and developer focused on building clear, reliable websites that balance thoughtful design
+        with solid functionality. I enjoy turning complex ideas into interfaces that feel approachable and easy to use.
+      </p>
+
+      <p>
+        Much of my work centers on front-end development, where structure, visual clarity, and maintainability matter.
+        I’m especially drawn to projects for small businesses, non-profits, and independent creators who need a strong,
+        trustworthy web presence.
+      </p>
+
+      <p>
+        I value careful craftsmanship, clear communication, and building things that last. Whether working solo or
+        contributing to a team, I approach projects with attention to detail and respect for both users and content.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Skills</h3>
+
+      <ul class="skill-list">
+        <li><strong>Front-end:</strong> HTML, CSS, JavaScript, React</li>
+        <li><strong>Platforms:</strong> WordPress, Neocities</li>
+        <li><strong>Deployment:</strong> GitHub Pages, AWS EC2</li>
+        <li><strong>Practices:</strong> Responsive design, accessibility basics, performance-conscious UI</li>
+        <li><strong>Tools:</strong> Git, GitHub, Figma, VS Code</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Contact</h2>
+          <p>Send a message or reach out via email.</p>
+        </div>
+
+        <div class="contact-card">
+          <p class="contact-line">
+            Email: <a href="mailto:you@email.com">cody_d_dalton@proton.me</a>
+          </p>
+          <p class="contact-line">
+            LinkedIn: <a href="https://www.linkedin.com/in/YOUR_PROFILE" target="_blank" rel="noopener">Cody-D-Dalton</a>
+          </p>
+          <p class="contact-line">
+            GitHub: <a href="https://github.com/codyddalton" target="_blank" rel="noopener">CodyDDalton</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Cody Dalton. All rights reserved.</p>
+      <p class="small">Built with HTML/CSS and hosted on GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script>
+     (function(){
+    const track = document.getElementById("projectsTrack");
+    const prev = document.getElementById("projectsPrev");
+    const next = document.getElementById("projectsNext");
+
+    if(!track || !prev || !next) return;
+
+    function slideAmount(){
+      const firstCard = track.querySelector(".card");
+      if(!firstCard) return 360;
+
+      const styles = window.getComputedStyle(track);
+      const gap = parseFloat(styles.gap || styles.columnGap || "16") || 16;
+      return firstCard.getBoundingClientRect().width + gap;
+    }
+
+    function updateButtons(){
+  const maxScroll = track.scrollWidth - track.clientWidth;
+
+  const atStart = track.scrollLeft <= 2;
+  const atEnd = track.scrollLeft >= maxScroll - 2;
+
+  prev.disabled = atStart;
+  next.disabled = atEnd;
+
+  const viewport = track.parentElement;
+  viewport.classList.toggle("at-start", atStart);
+  viewport.classList.toggle("at-end", atEnd);
+}
+
+    prev.addEventListener("click", () => {
+      track.scrollBy({ left: -slideAmount(), behavior: "smooth" });
+    });
+
+    next.addEventListener("click", () => {
+      track.scrollBy({ left: slideAmount(), behavior: "smooth" });
+    });
+
+    // Keyboard support
+    track.addEventListener("keydown", (e) => {
+      if(e.key === "ArrowLeft"){
+        e.preventDefault();
+        track.scrollBy({ left: -slideAmount(), behavior: "smooth" });
+      }
+      if(e.key === "ArrowRight"){
+        e.preventDefault();
+        track.scrollBy({ left: slideAmount(), behavior: "smooth" });
+      }
+    });
+
+    // Update button state on scroll + resize
+    track.addEventListener("scroll", updateButtons);
+    window.addEventListener("resize", updateButtons);
+
+    // Initial state
+    updateButtons();
+  })();
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
